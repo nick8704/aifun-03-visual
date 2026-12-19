@@ -31,4 +31,6 @@ def plot_distribution(data):
 if __name__ == '__main__':
     # Example data
     data = np.random.choice(['A', 'B', 'C'], size=100)
-    plot_distribution(data)
+    fig = plot_distribution(data)
+    fig.savefig("figs/task1_visualization.png", bbox_inches="tight", dpi=150)
+    plt.close(fig)

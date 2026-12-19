@@ -28,4 +28,5 @@ def create_interactive_plotly(df):
 if __name__ == '__main__':
     # Example data
     df = pd.DataFrame({'x': np.random.rand(50), 'y': np.random.rand(50)})
-    create_interactive_plotly(df)
+    fig = create_interactive_plotly(df)
+    fig.write_html("figs/task5_plotly.html")

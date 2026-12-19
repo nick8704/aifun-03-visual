@@ -59,4 +59,10 @@ if __name__ == '__main__':
         'B': np.random.rand(50) * 10,
         'C': np.random.rand(50) * 100
     })
-    perform_eda(df)
+    fig_box, fig_corr, _ = perform_eda(df)
+    
+    fig_box.savefig("figs/task4_exploratory_fig_box.png", bbox_inches="tight", dpi=150)
+    plt.close(fig_box)
+    
+    fig_corr.savefig("figs/task4_exploratory_fig_corr.png", bbox_inches="tight", dpi=150)
+    plt.close(fig_corr)

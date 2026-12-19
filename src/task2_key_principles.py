@@ -34,4 +34,6 @@ if __name__ == '__main__':
         'x': np.random.rand(50),
         'y': np.random.rand(50)
     })
-    create_scatter_plot(data)
+    fig = create_scatter_plot(data)
+    fig.savefig("figs/task2_key_principles.png", bbox_inches="tight", dpi=150)
+    plt.close(fig)

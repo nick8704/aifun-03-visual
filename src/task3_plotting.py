@@ -40,6 +40,14 @@ if __name__ == '__main__':
     y = np.sin(x)
     z = np.cos(x)
 
-    plot_1d(x)
-    plot_2d(x, y)
-    plot_3d(x, y, z)
+    fig_1d = plot_1d(x)
+    fig_1d.savefig("figs/task3_plotting_1d.png", bbox_inches="tight", dpi=150)
+    plt.close(fig_1d)
+    
+    fig_2d = plot_2d(x, y)
+    fig_2d.savefig("figs/task3_plotting_2d.png", bbox_inches="tight", dpi=150)
+    plt.close(fig_2d)
+        
+    fig_3d = plot_3d(x, y, z)
+    fig_3d.savefig("figs/task3_plotting_3d.png", bbox_inches="tight", dpi=150)
+    plt.close(fig_3d)
